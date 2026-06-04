@@ -1,0 +1,1 @@
+# Akamai-CDN-edge-cache-small-working-set-high-temporal-locality.
